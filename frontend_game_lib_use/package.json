@@ -1,0 +1,27 @@
+{
+  "name": "lunar-base-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14",
+    "@recast-navigation/three": "0.43.0",
+    "camera-controls": "^2.9",
+    "gsap": "^3.12",
+    "pinia": "^2.3",
+    "recast-navigation": "0.43.0",
+    "three": "^0.170",
+    "uplot": "^1.6",
+    "vue": "^3.5",
+    "vue-i18n": "^11.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0",
+    "vite": "^6.0"
+  }
+}

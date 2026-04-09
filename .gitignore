@@ -1,0 +1,37 @@
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+
+# ── frontend_game_lib_use (active frontend) ───────────────────────────────
+frontend_game_lib_use/node_modules/
+frontend_game_lib_use/dist/
+frontend_game_lib_use/.env
+frontend_game_lib_use/.env.local
+
+# ── frontend_game (legacy) ────────────────────────────────────────────────
+frontend_game/node_modules/
+frontend_game/dist/
+
+# ── frontend (legacy) ─────────────────────────────────────────────────────
+frontend/
+
+# ── Misc artefacts ────────────────────────────────────────────────────────
+screenshots/
+downladed_models/
+KB3D_LunarBase_Blender/
+.DS_Store
+*.blend1
+
+# ── Claude / dev tools ────────────────────────────────────────────────────
+.claude/
+.playwright-mcp/
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
