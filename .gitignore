@@ -13,6 +13,10 @@ frontend_game_lib_use/dist/
 frontend_game_lib_use/.env
 frontend_game_lib_use/.env.local
 
+# KB3D models — проприетарная лицензия, raw-файлы нельзя распространять публично.
+# Для получения: запустите  python scripts/setup_models.py
+frontend_game_lib_use/public/models/kb3d_*.glb
+
 # ── frontend_game (legacy) ────────────────────────────────────────────────
 frontend_game/node_modules/
 frontend_game/dist/

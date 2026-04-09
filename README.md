@@ -41,6 +41,26 @@ uv sync
 cd frontend_game_lib_use && npm install && cd ..
 ```
 
+### 3D-модели (обязательно)
+
+Модели базы распространяются по коммерческой лицензии и не хранятся в репозитории.
+Организаторы получат прямую ссылку от команды.
+
+Скачайте архив и распакуйте 7 файлов в папку:
+
+```text
+frontend_game_lib_use/public/models/
+├── kb3d_airlock.glb
+├── kb3d_energy.glb
+├── kb3d_habitat.glb
+├── kb3d_lab.glb
+├── kb3d_life_support.glb
+├── kb3d_pad.glb
+└── kb3d_storage.glb
+```
+
+Остальные файлы в папке (`our_moon.glb`, `tranquillity_base.glb`, `lunar_rover_lunokhod.glb` и др.) уже есть в репозитории.
+
 ## Запуск (режим разработки)
 
 Откройте два терминала:
